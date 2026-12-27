@@ -62,3 +62,4 @@ Learn the double-tap Ctrl shortcut on day one and stick with it. That one habit 
 Listary is a trademark of its respective owner. This page is an independent interview-style write-up and is not affiliated with or endorsed by the vendor. Behavior and interface details may differ across releases.
 
 <!-- m:fcce383d39 -->
+
